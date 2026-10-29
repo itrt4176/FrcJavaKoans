@@ -214,7 +214,11 @@ When you want your work graded:
 
 3. Pick the series you are submitting from the numbered list. You can also name it directly, for example `ghsubmit methods`.
 
-`ghsubmit` pushes your commits and starts the grading. If you want to fix something and try again, change your code, commit, and run the same command again. Resubmitting is fine.
+`ghsubmit` adds a small commit named "Submit <series>" (for example "Submit methods"), pushes your commits, and starts the grading. Each submission records its own commit, so you will see these in your history.
+
+Only committed work is submitted. If you have uncommitted changes, `ghsubmit` warns you and asks before continuing; answer `n`, commit, and run it again to include them.
+
+If you want to fix something and try again, change your code, commit, and run the same command again. Resubmitting is fine, even with no new changes.
 
 ### The series
 

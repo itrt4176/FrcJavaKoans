@@ -59,7 +59,26 @@ if [ -n "$(git status --porcelain)" ]; then
   esac
 fi
 
+if ! git symbolic-ref -q HEAD >/dev/null; then
+  echo "You are not on a branch; switch to your main branch first." >&2
+  exit 1
+fi
+
+# Every submission gets its own small "Submit <milestone>" commit, so each
+# tag points at a new commit and starts a new grading run (a tag pushed again
+# at the same commit runs nothing, and two milestones on one commit would
+# replace each other's results). commit-tree reuses HEAD's tree, so neither
+# uncommitted nor staged changes are included, and the index is left alone.
+before="$(git rev-parse HEAD)"
+if ! submit="$(git commit-tree "HEAD^{tree}" -p HEAD -m "Submit $m")" ||
+  ! git update-ref -m "ghsubmit: Submit $m" HEAD "$submit" "$before"; then
+  echo "Could not create the submission commit." >&2
+  exit 1
+fi
+
 if ! git push origin HEAD; then
+  # Undo the submission commit made above so a retry starts clean.
+  git update-ref -m "ghsubmit: undo Submit $m" HEAD "$before" "$submit" || true
   echo "Push failed. Try 'git pull' first, then run ghsubmit again." >&2
   exit 1
 fi
