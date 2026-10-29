@@ -1,0 +1,85 @@
+#!/usr/bin/env bash
+# Submit a koans milestone: pushes your work and tags it so grading runs.
+# Usage: ghsubmit [milestone]
+set -euo pipefail
+
+# milestones:begin
+MILESTONES=(
+  console-and-variables
+  methods
+  conditions
+  more-methods
+  decimal-numbers
+  loops
+  not7-game
+  classes
+  objects
+  arrays
+  interfaces
+)
+# milestones:end
+
+cd "$(git -C "$(dirname "$(readlink -f "$0")")" rev-parse --show-toplevel)"
+
+m=""
+if [ $# -ge 1 ]; then
+  m="$1"
+else
+  echo "Which milestone are you submitting?"
+  i=1
+  for t in "${MILESTONES[@]}"; do
+    printf '  %2d) %s\n' "$i" "$t"
+    i=$((i + 1))
+  done
+  read -r -p "Number: " choice || choice=""
+  if [[ "$choice" =~ ^[0-9]+$ ]] && [ "$choice" -ge 1 ] && [ "$choice" -le "${#MILESTONES[@]}" ]; then
+    m="${MILESTONES[$((choice - 1))]}"
+  else
+    echo "Unknown choice: $choice" >&2
+    exit 2
+  fi
+fi
+
+found=0
+for t in "${MILESTONES[@]}"; do
+  if [ "$t" = "$m" ]; then found=1; fi
+done
+if [ "$found" -ne 1 ]; then
+  echo "Unknown milestone: $m" >&2
+  echo "Valid milestones: ${MILESTONES[*]}" >&2
+  exit 2
+fi
+
+if [ -n "$(git status --porcelain)" ]; then
+  echo "Warning: you have uncommitted changes. They won't be submitted."
+  read -r -p "Submit anyway? [y/N] " answer || answer=""
+  case "$answer" in
+    y | Y) ;;
+    *) echo "Aborted."; exit 1 ;;
+  esac
+fi
+
+if ! git push origin HEAD; then
+  echo "Push failed. Try 'git pull' first, then run ghsubmit again." >&2
+  exit 1
+fi
+
+git tag -f "$m"
+if ! git push -f origin "refs/tags/$m"; then
+  echo "Pushing the tag '$m' failed." >&2
+  exit 1
+fi
+
+url=""
+remote="$(git remote get-url origin)"
+case "$remote" in
+  git@github.com:*) path="${remote#git@github.com:}" ;;
+  https://github.com/*) path="${remote#https://github.com/}" ;;
+  *) path="" ;;
+esac
+path="${path%.git}"
+path="${path%/}"
+if [ -n "$path" ]; then
+  url=" at https://github.com/$path/releases"
+fi
+echo "Submitted $m. Your results will appear${url} in a few minutes."

@@ -29,6 +29,9 @@
     },
     "postCreateCommand": "for ext in /home/vscode/wpilib/2026/vsCodeExtensions/*.vsix; do code --install-extension $ext; done",
     "remoteUser": "vscode",
+    "remoteEnv": {
+        "PATH": "${containerEnv:PATH}:${containerWorkspaceFolder}/bin"
+    },
     "features": {
         "ghcr.io/devcontainers/features/github-cli:1": {},
         "ghcr.io/devcontainer-community/devcontainer-features/jj-vcs.dev:1": {}
