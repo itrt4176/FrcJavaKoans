@@ -1,16 +1,36 @@
 {
-	"image": "mcr.microsoft.com/devcontainers/universal:2",
-	"postCreateCommand": "cd /opt && wget 'https://github.com/wpilibsuite/vscode-wpilib/releases/download/v2025.3.1/vscode-wpilib-2025.3.1.vsix'",
-	"features": {
-	},
-	"customizations": {
-	  "vscode": {
-		"settings": {
-			"java.server.launchMode": "Standard",
-			"redhat.telemetry.enabled": true
-		},
-		"extensions": ["/opt/vscode-wpilib-2025.3.1.vsix", "vscjava.vscode-java-pack", "vscjava.vscode-gradle", "vscjava.vscode-java-debug", "vscjava.vscode-java-dependency", "redhat.java", "ms-vscode.cpptools"]
-	  }
-	}
-  }
-  
+    "name": "FrcJavaKoans",
+    "image": "ghcr.io/npmanos/devcontainer_wpilib:2026",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "java.home": "/home/vscode/wpilib/2026/jdk",
+                "java.jdt.ls.java.home": "/home/vscode/wpilib/2026/jdk",
+                "java.import.gradle.java.home": "/home/vscode/wpilib/2026/jdk",
+                "java.configuration.runtimes": [
+                    {
+                        "name": "JavaSE-17",
+                        "path": "/home/vscode/wpilib/2026/jdk",
+                        "default": true
+                    }
+                ],
+                "terminal.integrated.env.linux": {
+                    "JAVA_HOME": "/home/vscode/wpilib/2026/jdk"
+                },
+                "extensions": [
+                    "yzhang.markdown-all-in-one",
+					"mdickin.markdown-shortcuts",
+                	"tomoki1207.pdf",
+                    "redhat.vscode-yaml",
+                    "jjk.jjk"
+                ]
+            }
+        }
+    },
+    "postCreateCommand": "for ext in /home/vscode/wpilib/2026/vsCodeExtensions/*.vsix; do code --install-extension $ext; done",
+    "remoteUser": "vscode",
+    "features": {
+        "ghcr.io/devcontainers/features/github-cli:1": {},
+        "ghcr.io/devcontainer-community/devcontainer-features/jj-vcs.dev:1": {}
+    }
+}
