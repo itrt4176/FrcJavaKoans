@@ -7,376 +7,260 @@ import engine.text.Localizable;
 public class Texts {
     // AboutConsoleAndVariables
     static final Localizable<String> DISPLAYING_SOME_TEXT_IN_THE_CONSOLE = 
-        local("Displaying some text in the console")
-        .fr("Afficher du texte dans la console");
+        local("Displaying some text in the console");
     static final Localizable<String> DISPLAYING_SOME_CALCULATION_IN_THE_CONSOLE = 
-        local("Displaying some calculation in the console")
-        .fr("Afficher un calcul dans la console");
+        local("Displaying some calculation in the console");
     static final Localizable<String> CREATING_A_VARIABLE_TO_STORE_A_VALUE = 
-        local("Creating a variable to store a value")
-        .fr("Créer une variable pour stocker une valeur");
+        local("Creating a variable to store a value");
     static final Localizable<String> CREATING_A_VARIABLE_TO_STORE_TEXT = 
-        local("Creating a variable to store text")
-        .fr("Créer une variable pour stocker du texte");
+        local("Creating a variable to store text");
     static final Localizable<String> ASKING_FOR_SOME_USER_ANSWER = 
-        local("Asking for some user answer")
-        .fr("Demander une réponse à l'utilisatrice·eur");
+        local("Asking for some user answer");
     static final Localizable<String> PLAY_WITH_TEXT_CONTENT = 
-        local("Play with text content")
-        .fr("Jouer avec du texte");
+        local("Play with text content");
     static final Localizable<String> PLAYING_MORE_WITH_TEXT_CONTENT = 
-        local("Playing more with text content")
-        .fr("Jouer plus avec du texte");
+        local("Playing more with text content");
     static final Localizable<String> PLAYING_WITH_TEXT_AND_NUMBERS_AT_THE_SAME_TIME = 
-        local("Playing with text and numbers at the same time")
-        .fr("Jouer avec du texte et des nombre en même temps");
+        local("Playing with text and numbers at the same time");
 
     static final Localizable<String> IN_5_YEARS_YOU_WILL_BE = 
-        local("In 5 years from now, you will be %s.")
-        .fr("Dans 5 ans, tu auras %s ans.");
+        local("In 5 years from now, you will be %s.");
     static final Localizable<String> IN_10_YEARS_YOU_WILL_BE = 
-        local("In 10 years from now, you will be %s.")
-        .fr("Dans 10 ans, tu auras %s ans.");
+        local("In 10 years from now, you will be %s.");
     static final Localizable<String> IN_20_YEARS_YOU_WILL_BE = 
-        local("In 20 years from now, you will be %s.")
-        .fr("Dans 20 ans, tu auras %s ans.");
+        local("In 20 years from now, you will be %s.");
     static final Localizable<String> YOUR_NAME_IS_AND_YOUR_AGE_IS = 
-        local("Your name is %s and your age is %s.")
-        .fr("Ton nom est %s et ton âge est %s ans.");
+        local("Your name is %s and your age is %s.");
     static final Localizable<String> WHAT_IS_YOUR_AGE = 
-        local("What is your age?")
-        .fr("Quel âge as tu?");
+        local("What is your age?");
     static final Localizable<String> YOUR_NAME_IS = 
-        local("Your name is:")
-        .fr("Ton nom est:");
+        local("Your name is:");
     static final Localizable<String> YOUR_NAME_IS_SINGLE_LINE = 
-        local("Your name is: %s")
-        .fr("Ton nom est: %s");
+        local("Your name is: %s");
     static final Localizable<String> WHAT_IS_YOUR_NAME = 
-        local("What is your name?")
-        .fr("Quel est ton nom?");
+        local("What is your name?");
 
     // AboutMethods
     static final Localizable<String> REPETITIVE_TASKS = 
-        local("Repetitive tasks")
-        .fr("Tâches répétitives");
+        local("Repetitive tasks");
     static final Localizable<String> REPETITIVE_TASKS_METHODS_TO_THE_RESCUE = 
-        local("Repetitive tasks: methods to the rescue")
-        .fr("Tâches répétitives: les méthodes à la rescousse");
+        local("Repetitive tasks: methods to the rescue");
     static final Localizable<String> METHODS_CAN_ALSO_RETURN_RESULTS = 
-        local("Methods can also return results")
-        .fr("Les méthodes peuvent aussi retourner des résultats");
+        local("Methods can also return results");
     static final Localizable<String> RETURNING_THE_OPPOSITE_OF_A_NUMBER = 
-        local("Returning the opposite of a number")
-        .fr("Retourner l'opposé d'un nombre");
+        local("Returning the opposite of a number");
     static final Localizable<String> HELPING_A_FARMER = 
-        local("Helping a farmer")
-        .fr("Aider une fermière");
+        local("Helping a farmer");
 
     // AboutConditions
     static final Localizable<String> IF_CONSTRUCT_AND_CONDITIONS = 
-        local("If construct, and conditions")
-        .fr("L'instruction if, et les conditions");
+        local("If construct, and conditions");
     static final Localizable<String> ELSE_IF_CONSTRUCT = 
-        local("Else if construct")
-        .fr("L'instruction else if");
+        local("Else if construct");
     static final Localizable<String> AN_EXAM_S_GRADE = 
-        local("An exam's grade")
-        .fr("Une note d'examen");
+        local("An exam's grade");
 
     static final Localizable<String> POSITIVE = 
-        local("positive")
-        .fr("positif");
+        local("positive");
     static final Localizable<String> NEGATIVE = 
-        local("negative")
-        .fr("négatif");
+        local("negative");
     static final Localizable<String> ZERO = 
-        local("zero")
-        .fr("zéro");
+        local("zero");
     static final Localizable<String> YOU_CHEAT = 
-        local("You cheat!")
-        .fr("Tu triches!");
+        local("You cheat!");
     static final Localizable<String> GOT_EVERYTHING_RIGHT = 
-        local("Congratulations! You got everything right!")
-        .fr("Bravo, tu as tout bon!");        
+        local("Congratulations! You got everything right!");        
     static final Localizable<String> OOPS = 
-        local("Oops!")
-        .fr("Ouch!");
+        local("Oops!");
     static final Localizable<String> YOU_FAILED = 
-        local("You failed!")
-        .fr("Échec!");        
+        local("You failed!");        
     static final Localizable<String> YOU_PASS = 
-        local("Congratulations! You pass!")
-        .fr("Bravo, tu passes!");
+        local("Congratulations! You pass!");
 
     // AboutMoreMethods
     static final Localizable<String> COMPUTING_THE_ABSOLUTE_VALUE_OF_A_NUMBER = 
-        local("Computing the absolute value of a number")
-        .fr("Calculer la valeur absolue");
+        local("Computing the absolute value of a number");
     static final Localizable<String> WHAT_S_THE_MIN_VALUE = 
-        local("What's the min value?")
-        .fr("Quelle est la plus petite valeur?");
+        local("What's the min value?");
     static final Localizable<String> COMPUTING_THE_REMAINDER_OF_AN_INTEGER_DIVISION = 
-        local("Computing the remainder of an integer division")
-        .fr("Calculer le reste de la division entière");
+        local("Computing the remainder of an integer division");
     static final Localizable<String> COMPUTING_WHETHER_A_NUMBER_IS_EVEN_OR_NOT = 
-        local("Computing whether a number is even or not")
-        .fr("Calculer is un nombre est pair");
+        local("Computing whether a number is even or not");
     static final Localizable<String> COMPUTING_WHETHER_A_NUMBER_IS_A_MULTIPLE_OF_ANOTHER = 
-        local("Computing whether a number is a multiple of another")
-        .fr("Calculer si un nombre est un multiple d'un autre");
+        local("Computing whether a number is a multiple of another");
     static final Localizable<String> FIZZ_BUZZ = 
-        local("Fizz Buzz")
-        .fr("Fizz Buzz");
+        local("Fizz Buzz");
 
     // AboutDecimalNumbers
     static final Localizable<String> CONVERTING_A_MEASURE_OF_LENGTH = 
-        local("Converting a measure of length")
-        .fr("Convertir une mesure de longueur");
+        local("Converting a measure of length");
     static final Localizable<String> CONVERTING_THE_OTHER_WAY = 
-        local("Converting the other way")
-        .fr("Convertir dans l'autre sens");
+        local("Converting the other way");
     static final Localizable<String> COMPUTING_SOME_GEOMETRY = 
-        local("Computing some geometry")
-        .fr("Calculer de la géométrie");
+        local("Computing some geometry");
     static final Localizable<String> COMPUTING_HOW_LONG_A_ROBOT_IS_TRAVELING_STEP_1 = 
-        local("Computing how long a robot is traveling step 1")
-        .fr("Calculer la distance parcourue par un robot, étape 1");
+        local("Computing how long a robot is traveling step 1");
     static final Localizable<String> COMPUTING_HOW_LONG_A_ROBOT_IS_TRAVELING_STEP_2 = 
-        local("Computing how long a robot is traveling step 2")
-        .fr("Calculer la distance parcourue par un robot, étape 2");
+        local("Computing how long a robot is traveling step 2");
     static final Localizable<String> COMPUTING_HOW_LONG_A_ROBOT_IS_TRAVELING_FINAL_STEP = 
-        local("Computing how long a robot is traveling final step")
-        .fr("Calculer la distance parcourue par un robot, étape finale");
+        local("Computing how long a robot is traveling final step");
 
     // AboutLoops
     static final Localizable<String> FIRST_LOOP = 
-        local("First loop")
-        .fr("Première boucle");
+        local("First loop");
     static final Localizable<String> PRINTING_WHERE_WE_ARE_IN_A_LOOP = 
-        local("Printing where we are in a loop")
-        .fr("Afficher où nous sommes dans une boucle");
+        local("Printing where we are in a loop");
     static final Localizable<String> COUNTING_IN_REVERSE = 
-        local("Counting in reverse")
-        .fr("Compter à l'envers");
+        local("Counting in reverse");
     static final Localizable<String> MULTIPLES_OF_7 = 
-        local("Multiples of 7")
-        .fr("Multiples de 7");
+        local("Multiples of 7");
     static final Localizable<String> MULTIPLES_OF_7_OR_8 = 
-        local("Multiples of 7 or 8")
-        .fr("Multiple de 7 ou 8");
+        local("Multiples of 7 or 8");
     static final Localizable<String> EXPONENTS = 
-        local("Exponents")
-        .fr("Exposants");
+        local("Exponents");
     static final Localizable<String> EXPONENTS_INCLUDING_0 = 
-        local("Exponents, including 0")
-        .fr("Exposants, incluant 0");
+        local("Exponents, including 0");
     static final Localizable<String> FACTORIAL = 
-        local("Factorial")
-        .fr("Factorielle");
+        local("Factorial");
 
     // AboutNot7Game
     static final Localizable<String> ROLLING_A_6_SIDED_DIE = 
-        local("Rolling a 6 sided die")
-        .fr("Lancer un dé");
+        local("Rolling a 6 sided die");
     static final Localizable<String> ASKING_A_QUESTION_TO_THE_PLAYER = 
-        local("Asking a question to the player")
-        .fr("Poser une question au joueur");
+        local("Asking a question to the player");
     static final Localizable<String> ROLLING_2_DICE = 
-        local("Rolling 2 dice")
-        .fr("Lancer 2 dés");
+        local("Rolling 2 dice");
     static final Localizable<String> PROGRAMMING_A_ROUND_OF_THE_GAME_1ST_STEP = 
-        local("Programming a round of the game: 1st step")
-        .fr("Programmer une manche du jeu: 1ère étape");
+        local("Programming a round of the game: 1st step");
     static final Localizable<String> PROGRAMMING_A_ROUND_OF_THE_GAME_2ND_STEP = 
-        local("Programming a round of the game: 2nd step")
-        .fr("Programmer une manche du jeu: 2ème étape");
+        local("Programming a round of the game: 2nd step");
     static final Localizable<String> PROGRAMMING_A_ROUND_OF_THE_GAME_3RD_STEP = 
-        local("Programming a round of the game: 3rd step")
-        .fr("Programmer une manche du jeu: 3ème étape");
+        local("Programming a round of the game: 3rd step");
     static final Localizable<String> PROGRAMMING_A_ROUND_OF_THE_GAME_4TH_STEP = 
-        local("Programming a round of the game: 4th step")
-        .fr("Programmer une manche du jeu: 4ème étape");
+        local("Programming a round of the game: 4th step");
     static final Localizable<String> PROGRAMMING_A_ROUND_OF_THE_GAME_FINAL_STEP = 
-        local("Programming a round of the game: final step")
-        .fr("Programmer une manche du jeu: dernière étape");
+        local("Programming a round of the game: final step");
     static final Localizable<String> PROGRAMMING_THE_GAME_1ST_STEP = 
-        local("Programming the game: 1st step")
-        .fr("Programmer le jeu: 1ère étape");
+        local("Programming the game: 1st step");
     static final Localizable<String> PROGRAMMING_THE_GAME_FINAL_STEP = 
-        local("Programmer le jeu: dernière étape")
-        .fr("Afficher");
+        local("Programmer le jeu: dernière étape");
 
     static final Localizable<String> DO_YOU_WANT_TO_CONTINUE = 
-        local("Do you want to continue [y/n]?")
-        .fr("Voulez-vous continuer [o/n]?");
+        local("Do you want to continue [y/n]?");
     static final Localizable<String> DO_YOU_LIKE_JAVA = 
-        local("Do you like Java [y/n]?")
-        .fr("Aimez-vous Java [o/n]?");
+        local("Do you like Java [y/n]?");
     static final Localizable<String> Y = 
-        local("y")
-        .fr("o");
+        local("y");
     static final Localizable<String> N = 
-        local("n")
-        .fr("n");
+        local("n");
     static final Localizable<String> YOU_THREW = 
-        local("You threw %s and %s.")
-        .fr("Vous avez lancé un %s et un %s.");
+        local("You threw %s and %s.");
     static final Localizable<String> DO_YOU_WANT_TO_THROW_AGAIN = 
-        local("Do you want to throw again [y/n]?")
-        .fr("Voulez-vous continuer à lancer [o/n]?");
+        local("Do you want to throw again [y/n]?");
     static final Localizable<String> YOUR_RESULT_SO_FAR = 
-        local("Your result so far: %s.")
-        .fr("Votre résultat jusqu'à maintenant: %s.");            
+        local("Your result so far: %s.");            
     static final Localizable<String> OH_NO_NOT7_YOU_LOOSE = 
-        local("Oh no, Not 7! You lose!")
-        .fr("Oh non, Pas 7! Vous avez perdu!");
+        local("Oh no, Not 7! You lose!");
     static final Localizable<String> WELL_DONE_YOUR_SCORE_IS = 
-        local("Well done, your score is %s!")
-        .fr("Bravo, votre score est %s!");            
+        local("Well done, your score is %s!");            
     static final Localizable<String> PLAYER_1_ITS_YOUR_TURN = 
-        local("Player 1, it's your turn!")
-        .fr("Joueur 1, c'est votre tour!");   
+        local("Player 1, it's your turn!");   
     static final Localizable<String> PLAYER_2_ITS_YOUR_TURN = 
-        local("Player 2, it's your turn!")
-        .fr("Joueur 2, c'est votre tour!"); 
+        local("Player 2, it's your turn!"); 
     static final Localizable<String> PLAYER_1_WINS = 
-        local("Congratulations, player 1 wins!!!")
-        .fr("Bravo, le joueur 1 gagne!!!"); 
+        local("Congratulations, player 1 wins!!!"); 
     static final Localizable<String> PLAYER_2_WINS = 
-        local("Congratulations, player 2 wins!!!")
-        .fr("Bravo, le joueur 2 gagne!!!"); 
+        local("Congratulations, player 2 wins!!!"); 
     static final Localizable<String> TIE = 
-        local("Tie!")
-        .fr("Égalité!"); 
+        local("Tie!"); 
 
     // AboutClasses
     static final Localizable<String> CLASSES_AND_PACKAGES = 
-        local("Classes and packages")
-        .fr("Classes et packages");
+        local("Classes and packages");
     static final Localizable<String> USING_A_DIFFERENT_CLASS = 
-        local("Using a different class")
-        .fr("Utiliser une classe différente");
+        local("Using a different class");
     static final Localizable<String> AN_OTHER_CLASS_IN_A_NESTED_PACKAGE = 
-        local("An other class in a nested package")
-        .fr("Une classe dans un package imbriqué");
+        local("An other class in a nested package");
     static final Localizable<String> USING_A_CLASS_IN_A_NESTED_PACKAGE = 
-        local("Using a class in a nested package")
-        .fr("Utiliser une classe d'un package imbriqué");
+        local("Using a class in a nested package");
     static final Localizable<String> USING_A_CLASS_FROM_A_PREVIOUS_KOAN = 
-        local("Using a class from a previous Koan")
-        .fr("Utiliser une classe d'un Koan précédent");
+        local("Using a class from a previous Koan");
 
     // AboutObjects
     static final Localizable<String> THE_FIRST_OBJECT = 
-        local("The first object")
-        .fr("Le premier objet");
+        local("The first object");
     static final Localizable<String> AN_OBJECT_METHOD = 
-        local("An object method")
-        .fr("Une méthode d'objet");
+        local("An object method");
     static final Localizable<String> AN_OTHER_OBJECT_METHOD = 
-        local("An other object method")
-        .fr("Une autre méthode d'objet");
+        local("An other object method");
     static final Localizable<String> AN_OBJECT_USING_OTHER_KIND_OF_OBJECTS = 
-        local("An object... using other kind of objects")
-        .fr("Un objet... utilisant d'autres objets");
+        local("An object... using other kind of objects");
     static final Localizable<String> USING_OTHER_OBJECT_S_METHOD = 
-        local("Using other object's method")
-        .fr("Utiliser la méthode d'un autre objet");
+        local("Using other object's method");
     static final Localizable<String> USING_ANOTHER_OBJECT_S_METHOD = 
-        local("Using another object's method")
-        .fr("Utiliser une autre méthode d'un autre objet");
+        local("Using another object's method");
     static final Localizable<String> APPLY_LEARNINGS_THE_CIRCLE_CLASS = 
-        local("Apply learnings: the Circle class")
-        .fr("Appliquer ses connaissances: la classe Circle");
+        local("Apply learnings: the Circle class");
     static final Localizable<String> APPLY_LEARNINGS_CIRCLE_TRANSLATION = 
-        local("Apply learnings: circle translation")
-        .fr("Appliquer ses connaissances: translation d'un cercle");
+        local("Apply learnings: circle translation");
     static final Localizable<String> OBJECTS_WITH_MUTATING_FIELDS = 
-        local("Objects with mutating fields")
-        .fr("Objets avec champs muables");
+        local("Objects with mutating fields");
     static final Localizable<String> MUTATE_OBJECT_S_FIELDS = 
-        local("Mutate object's fields")
-        .fr("Changer la valeur des champs d'un objet");
+        local("Mutate object's fields");
     static final Localizable<String> MORE_OBJECT_S_FIELDS_MUTATIONS = 
-        local("More object's fields mutations")
-        .fr("Plus de changement de valeur");
+        local("More object's fields mutations");
     static final Localizable<String> COMPUTING_THE_TOTAL_SCORE_FOR_A_ROBOT = 
-        local("Computing the total score for a robot")
-        .fr("Calculer le score total d'un robot");
+        local("Computing the total score for a robot");
     static final Localizable<String> COMPUTING_THE_TOTAL_SCORE_FOR_AN_ENTIRE_ALLIANCE = 
-        local("Computing the total score for an entire alliance")
-        .fr("Calculer le score total d'une alliance au complet");
+        local("Computing the total score for an entire alliance");
 
     static final Localizable<String> ROBOT_SCORE_TO_STRING_0 = 
-        local("RobotScore: notes in speaker = 0; notes in amp = 0")
-        .fr("ScoreRobot: notes dans le haut parleur = 0; notes dans le amp = 0");
+        local("RobotScore: notes in speaker = 0; notes in amp = 0");
     static final Localizable<String> ROBOT_SCORE_TO_STRING_1_0 = 
-        local("RobotScore: notes in speaker = 1; notes in amp = 0")
-        .fr("ScoreRobot: notes dans le haut parleur = 1; notes dans le amp = 0");
+        local("RobotScore: notes in speaker = 1; notes in amp = 0");
     static final Localizable<String> ROBOT_SCORE_TO_STRING_2_0 = 
-        local("RobotScore: notes in speaker = 2; notes in amp = 0")
-        .fr("ScoreRobot: notes dans le haut parleur = 2; notes dans le amp = 0");
+        local("RobotScore: notes in speaker = 2; notes in amp = 0");
     static final Localizable<String> ROBOT_SCORE_TO_STRING_0_1 = 
-        local("RobotScore: notes in speaker = 0; notes in amp = 1")
-        .fr("ScoreRobot: notes dans le haut parleur = 0; notes dans le amp = 1");
+        local("RobotScore: notes in speaker = 0; notes in amp = 1");
     static final Localizable<String> ROBOT_SCORE_TO_STRING_0_2 = 
-        local("RobotScore: notes in speaker = 0; notes in amp = 2")
-        .fr("ScoreRobot: notes dans le haut parleur = 0; notes dans le amp = 2");
+        local("RobotScore: notes in speaker = 0; notes in amp = 2");
 
     // AboutArrays
     static final Localizable<String> FOR_LOOPS = 
-        local("For loops")
-        .fr("Boucles for");
+        local("For loops");
     static final Localizable<String> FIRST_ELEMENT_OF_AN_ARRAY = 
-        local("First element of an array")
-        .fr("Premier élément d'un tableau");
+        local("First element of an array");
     static final Localizable<String> LAST_ELEMENT_OF_AN_ARRAY = 
-        local("Last element of an array")
-        .fr("Dernier élément d'un tableau");
+        local("Last element of an array");
     static final Localizable<String> FINDING_AN_ELEMENT = 
-        local("Finding an element")
-        .fr("Trouver un élément");
+        local("Finding an element");
     static final Localizable<String> FINDING_AN_ELEMENT_AT_THE_END = 
-        local("Finding an element at the end")
-        .fr("Trouver un élément à la fin");
+        local("Finding an element at the end");
     static final Localizable<String> FINDING_THE_SMALLEST_ELEMENT = 
-        local("Finding the smallest element")
-        .fr("Trouver l'élément le plus petit");
+        local("Finding the smallest element");
     static final Localizable<String> FINDING_THE_SMALLEST_ELEMENT_REVISITED = 
-        local("Finding the smallest element, revisited")
-        .fr("Trouver l'élément le plus petit, revisité.");
+        local("Finding the smallest element, revisited");
     static final Localizable<String> COMPUTING_THE_SUM = 
-        local("Computing the sum")
-        .fr("Calculer la somme");
+        local("Computing the sum");
     static final Localizable<String> COMPUTING_THE_AVERAGE = 
-        local("Computing the average")
-        .fr("Calculer la moyenne");
+        local("Computing the average");
     static final Localizable<String> FILLING_AN_ARRAY = 
-        local("Filling an array")
-        .fr("Remplir un tableau");
+        local("Filling an array");
     static final Localizable<String> CREATING_A_SERIE = 
-        local("Creating a serie")
-        .fr("Créer une série");
+        local("Creating a serie");
     static final Localizable<String> SWITCH_TWO_ELEMENTS = 
-        local("Switch two elements")
-        .fr("Intervertir 2 éléments");
+        local("Switch two elements");
     static final Localizable<String> REVERSE_AN_ARRAY = 
-        local("Reverse an array")
-        .fr("Inverser un tableau");
+        local("Reverse an array");
 
     // AboutInterfaces
     static final Localizable<String> FIRST_INTERFACE_IMPLEMENTATIONS = 
-        local("First interface implementations")
-        .fr("Première implémentations d'interface");
+        local("First interface implementations");
     static final Localizable<String> ANONYMOUS_INTERFACE_IMPLEMENTATION = 
-        local("Anonymous interface implementation")
-        .fr("Anonymous interface implementation");
+        local("Anonymous interface implementation");
     static final Localizable<String> LAMBDA_METHODS = 
-        local("Lambda methods")
-        .fr("Méthodes lambda");
+        local("Lambda methods");
     static final Localizable<String> COMMON_LAMBDA_INTERFACES = 
-        local("Common lambda interfaces")
-        .fr("Interfaces lambda communes");
+        local("Common lambda interfaces");
 }
 

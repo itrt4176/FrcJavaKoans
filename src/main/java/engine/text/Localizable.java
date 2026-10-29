@@ -14,10 +14,6 @@ public sealed interface Localizable<T> {
      * Returns the item for the given locale.
      */
     T get(Locale locale);
-    /**
-     * Returns a new localizable with an item for the 'fr' locale.
-     */
-    Localizable<T> fr(T frItem);
 
     <U> Localizable<U> map(Function<T, U> transformFunction);
 
@@ -49,12 +45,6 @@ final class Local<T> implements Localizable<T> {
     }
 
     @Override
-    public Localizable<T> fr(T frItem) {
-        items.put(Locale.fr, frItem);
-        return this;
-    }
-
-    @Override
     public <U> Local<U> map(final Function<T, U> mapFunc) {
         var newItems = items.entrySet()
             .stream()
@@ -76,11 +66,6 @@ final class Global<T> implements Localizable<T> {
 
     public Global(T item) {
         this.item = item;
-    }
-
-    @Override
-    public Localizable<T> fr(T frItem) {
-        throw new IllegalStateException("This localizable do not vary from one locale to the other. Did you mean to create the Localizable with Localizable.local(...) instead?");
     }
 
     @Override

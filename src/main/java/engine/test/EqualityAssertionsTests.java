@@ -42,7 +42,7 @@ public class EqualityAssertionsTests {
         new ValueData("returnDouble", 3.0, 4.0, "3.0", "4.0"),
         new ValueData("returnBoolean", false, true, "false", "true"),
         new ValueData("returnString", "abc", "def", "\"abc\"", "\"def\""),
-        new ValueData("returnString", local("english").fr("french"), "english2", "\"english\"", "\"english2\""),
+        new ValueData("returnString", local("english"), "english2", "\"english\"", "\"english2\""),
         new ValueData("returnIntArray", new int[]{1, 3}, new int[]{1, 2}, "new int[]{1,3}", "new int[]{1,2}")
     );
     private static final DoubleToIntFunction EXAMPLE_RANDOM_LOGIC = randomNumber -> (int)Math.floor(randomNumber * 1000);

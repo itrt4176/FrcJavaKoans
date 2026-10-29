@@ -14,8 +14,8 @@ public class ExpressionTests {
     private static final Expression COMPLEX_EXAMPLE_EXPRESSION =
         assignVariable(
             "a", 
-            newObject("engine.test.ExpressionTests$AClass", local("englishArg1").fr("frenchArg1"), 3)
-                .call("aStringMethod", local("englishVal").fr("frenchVal"))
+            newObject("engine.test.ExpressionTests$AClass", local("englishArg1"), 3)
+                .call("aStringMethod", local("englishVal"))
                 .call("toLowerCase")
         );
 
@@ -26,15 +26,6 @@ public class ExpressionTests {
 
         assertTrue(null == res, "An assignment should return null");
         assertEquals("englishval", ctx.getVariableValue("a"));
-    }
-
-    public static void whenExecuteComplexExpressionInFrenchThenReturnResult() {
-        final var ctx = new ExecutionContext(global(type(ExpressionTests.class)), Locale.fr);
-
-        final var res = COMPLEX_EXAMPLE_EXPRESSION.execute(ctx);
-
-        assertTrue(null == res, "An assignment should return null");
-        assertEquals("frenchval", ctx.getVariableValue("a"));
     }
 
     public static void whenFormatComplexExpression() {
@@ -109,15 +100,15 @@ public class ExpressionTests {
     }
 
     public static void whenExecuteLiteralOflocalizableThenReturnValueInRightLocale() {
-        assertEquals("english", execute(lit(local("english").fr("french"))));
+        assertEquals("english", execute(lit(local("english"))));
     }
 
     public static void whenFormatLiteralOflocalizable() {
-        assertEquals("\"english\"", format(lit(local("english").fr("french"))));
+        assertEquals("\"english\"", format(lit(local("english"))));
     }
 
     public static void whenComputeTypeOfLiteralOflocalizable() {
-        assertEquals(String.class, expressionClass(lit(local("english").fr("french"))));
+        assertEquals(String.class, expressionClass(lit(local("english"))));
     }
 
     public static void whenExecuteKoanStringMethodThenReturnResult() {

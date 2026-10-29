@@ -14,8 +14,8 @@ import java.util.List;
 
 public class FmtTests {
     private static final Locale DEFAULT_LOCALE = Locale.en;
-    private static final Localizable<String> SOME_TEXT = local("english").fr("french");
-    private static final Localizable<String> SOME_TEMPLATE = local("english(%s, %s)").fr("french(%s, %s)");
+    private static final Localizable<String> SOME_TEXT = local("english");
+    private static final Localizable<String> SOME_TEMPLATE = local("english(%s, %s)");
     
     public static void whenFormatSameStyle() {
         assertFormatted("\033[0menglish\033[0m", sameStyle(SOME_TEXT));
@@ -81,10 +81,6 @@ public class FmtTests {
         assertFormatted("\033[1menglish(\033[0menglish\033[1m, \033[0;31menglish\033[1m)\033[0m", strong(SOME_TEMPLATE, normal(SOME_TEXT), red(SOME_TEXT)));
     }
     
-    public static void whenFormatStrongTemplateInFrench() {
-        assertFormattedInFrench("\033[1mfrench(\033[0mfrench\033[1m, \033[0;31mfrench\033[1m)\033[0m", strong(SOME_TEMPLATE, normal(SOME_TEXT), red(SOME_TEXT)));
-    }
-    
     public static void whenFormatCodeText() {
         assertFormatted("\033[38;5;27mnew String()\033[0m", code("new String()"));
     }
@@ -115,10 +111,6 @@ public class FmtTests {
 
     public static void whenFormatManyDoublesSequence() {
         assertFormatted("\033[0m\033[0;32m2.5\033[0m, \033[0;32m-1.2\033[0m, \033[0;32m0.0\033[0m and \033[0;32m3.14\033[0m\033[0m", sequence(new double[]{2.5, -1.2, 0, 3.14}, Style.Green));
-    }
-
-    public static void whenFormatManyDoublesSequenceInFrench() {
-        assertFormattedInFrench("\033[0m\033[0;32m2.5\033[0m, \033[0;32m-1.2\033[0m, \033[0;32m0.0\033[0m et \033[0;32m3.14\033[0m\033[0m", sequence(new double[]{2.5, -1.2, 0, 3.14}, Style.Green));
     }
 
     public static void whenFormatEmptyStringSequence() {
@@ -153,17 +145,8 @@ public class FmtTests {
         assertFormatted("\033[0m\033[0;32menglish\033[0m, \033[0;32menglish\033[0m, \033[0;32menglish\033[0m and \033[0;32menglish\033[0m\033[0m", sequence(List.of(SOME_TEXT, SOME_TEXT, SOME_TEXT, SOME_TEXT), Style.Green));
     }
 
-    public static void whenFormatManyItemsSequenceInFrench() {
-        assertFormattedInFrench("\033[0m\033[0;32mfrench\033[0m, \033[0;32mfrench\033[0m, \033[0;32mfrench\033[0m et \033[0;32mfrench\033[0m\033[0m", sequence(List.of(SOME_TEXT, SOME_TEXT, SOME_TEXT, SOME_TEXT), Style.Green));
-    }
-
     private static void assertFormatted(String expected, Fmt fmt) {
         String actual = fmt.format(DEFAULT_LOCALE);
-        assertEquals(expected, actual);
-    }
-
-    private static void assertFormattedInFrench(String expected, Fmt fmt) {
-        String actual = fmt.format(Locale.fr);
         assertEquals(expected, actual);
     }
 }
