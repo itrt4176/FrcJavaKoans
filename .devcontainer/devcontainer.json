@@ -16,15 +16,15 @@
                 ],
                 "terminal.integrated.env.linux": {
                     "JAVA_HOME": "/home/vscode/wpilib/2026/jdk"
-                },
-                "extensions": [
-                    "yzhang.markdown-all-in-one",
-					"mdickin.markdown-shortcuts",
-                	"tomoki1207.pdf",
-                    "redhat.vscode-yaml",
-                    "jjk.jjk"
-                ]
-            }
+                }
+            },
+            "extensions": [
+                "yzhang.markdown-all-in-one",
+                "mdickin.markdown-shortcuts",
+                "tomoki1207.pdf",
+                "redhat.vscode-yaml",
+                "jjk.jjk"
+            ]
         }
     },
     "postCreateCommand": "for ext in /home/vscode/wpilib/2026/vsCodeExtensions/*.vsix; do code --install-extension $ext; done",
