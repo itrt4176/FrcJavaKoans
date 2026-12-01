@@ -20,7 +20,6 @@
             },
             "extensions": [
                 "yzhang.markdown-all-in-one",
-                "mdickin.markdown-shortcuts",
                 "tomoki1207.pdf",
                 "redhat.vscode-yaml",
                 "jjk.jjk"
