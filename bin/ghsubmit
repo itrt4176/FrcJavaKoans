@@ -83,7 +83,8 @@ if ! git push origin HEAD; then
   exit 1
 fi
 
-git tag -f "$m"
+# --no-sign: with tag.gpgSign set, git would demand a tag message and stop here.
+git tag -f --no-sign "$m"
 if ! git push -f origin "refs/tags/$m"; then
   echo "Pushing the tag '$m' failed." >&2
   exit 1
