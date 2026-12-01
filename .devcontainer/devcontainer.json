@@ -19,6 +19,7 @@
                 }
             },
             "extensions": [
+                "vscjava.vscode-java-pack",
                 "yzhang.markdown-all-in-one",
                 "tomoki1207.pdf",
                 "redhat.vscode-yaml",
@@ -26,7 +27,7 @@
             ]
         }
     },
-    "postCreateCommand": "for ext in /home/vscode/wpilib/2026/vsCodeExtensions/*.vsix; do code --install-extension $ext; done",
+    "postCreateCommand": "for ext in /home/vscode/wpilib/*.vsix; do code --install-extension $ext; done",
     "remoteUser": "vscode",
     "remoteEnv": {
         "PATH": "${containerEnv:PATH}:${containerWorkspaceFolder}/bin"
