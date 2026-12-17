@@ -1,37 +1,34 @@
 {
-    "name": "FrcJavaKoans",
-    "image": "ghcr.io/npmanos/devcontainer_wpilib:2026",
+    "name": "FrcJavaKoans-devcontainer",
+    "image": "ghcr.io/npmanos/devcontainer-wpilib:2026.2.1-java",
+    "containerEnv": {
+        "JAVA_HOME": "/home/vscode/.local/share/wpilib/.current/jdk"
+    },
     "customizations": {
         "vscode": {
             "settings": {
-                "java.home": "/home/vscode/wpilib/2026/jdk",
-                "java.jdt.ls.java.home": "/home/vscode/wpilib/2026/jdk",
-                "java.import.gradle.java.home": "/home/vscode/wpilib/2026/jdk",
+                "java.import.gradle.java.home": "/home/vscode/.local/share/wpilib/.current/jdk",
                 "java.configuration.runtimes": [
                     {
                         "name": "JavaSE-17",
-                        "path": "/home/vscode/wpilib/2026/jdk",
+                        "path": "/home/vscode/.local/share/wpilib/.current/jdk",
                         "default": true
                     }
                 ],
-                "terminal.integrated.env.linux": {
-                    "JAVA_HOME": "/home/vscode/wpilib/2026/jdk"
-                }
-            },
-            "extensions": [
-                "vscjava.vscode-java-pack",
-                "yzhang.markdown-all-in-one",
-                "tomoki1207.pdf",
-                "redhat.vscode-yaml",
-                "jjk.jjk"
-            ]
+                "extensions": [
+                    "vscjava.vscode-java-pack",
+                    "yzhang.markdown-all-in-one",
+                    "tomoki1207.pdf",
+                    "redhat.vscode-yaml",
+                    "jjk.jjk"
+                ]
+            }
         }
     },
-    "postCreateCommand": "for ext in /home/vscode/wpilib/*.vsix; do code --install-extension $ext; done",
-    "remoteUser": "vscode",
-    "remoteEnv": {
-        "PATH": "${containerEnv:PATH}:${containerWorkspaceFolder}/bin"
+    "postCreateCommand": {
+        "installExts": "for ext in /home/vscode/.local/share/wpilib/.current/vsCodeExtensions/*.vsix; do code --install-extension $ext; done"
     },
+    "remoteUser": "vscode",
     "features": {
         "ghcr.io/devcontainers/features/github-cli:1": {},
         "ghcr.io/devcontainer-community/devcontainer-features/jj-vcs.dev:1": {}
